@@ -57,3 +57,78 @@ The website is fully responsive and optimized for desktop and mobile devices.
 │ └── CV_Juan_Montalvo_IT.pdf
 └── README.md
 ```
+
+---
+
+## Installation & Usage
+
+### Option 1: Run Locally
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/mijuanmontalvo/PortfolioJuan
+2. Open the project folder.
+
+3. Double-click index.html or open it with a browser.
+
+### Option 2: Live Server (Recommended for development)
+
+1. Open the project in Visual Studio Code
+
+2. Install the Live Server extension
+
+3. Right-click on index.html → Open with Live Server
+
+## Portfolio Projects Included
+
+- GoldenBites – Food reservation web application
+👉 https://github.com/mijuanmontalvo/GoldenBites
+
+- Personal Portfolio Website
+👉 https://github.com/mijuanmontalvo/PortfolioJuan
+
+- Design Patterns Documentation
+👉 https://github.com/mijuanmontalvo/pattern-library
+
+## Resume (CV)
+The CV is available for download directly from the website or here:
+📄 documents/CV_Juan_Montalvo_IT.pdf
+
+## Learning Objectives
+
+Through this project, I strengthened my skills in:
+
+- Semantic HTML structure
+
+- Advanced CSS styling and animations
+
+- Responsive web design
+
+- JavaScript-based UI interactions
+
+- Personal branding and UX/UI presentation
+
+- Structuring projects for GitHub portfolios
+
+## Future Improvements
+- Add a backend contact form (PHP or Node.js)
+
+- Improve accessibility (ARIA labels, contrast)
+
+- Dark/light mode toggle
+
+- Deploy using GitHub Pages or Netlify
+
+- Multilingual support (EN / ES)
+
+## License
+
+This project is open-source and available under the MIT License.
+
+## Author
+Juan Montalvo
+Web Designer & Developer – UI/UX
+- 📍 Dieppe (Moncton), New Brunswick, Canada
+
+- GitHub: https://github.com/mijuanmontalvo
+
+- LinkedIn: https://www.linkedin.com/in/juan-montalvo-619970332/

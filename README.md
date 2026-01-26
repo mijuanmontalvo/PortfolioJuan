@@ -42,6 +42,7 @@ The website is fully responsive and optimized for desktop and mobile devices.
 ---
 
 ## Project Structure
+```
 ├── index.html
 ├── estilo.css
 ├── script.js
@@ -55,3 +56,4 @@ The website is fully responsive and optimized for desktop and mobile devices.
 ├── 📁documents
 │ └── CV_Juan_Montalvo_IT.pdf
 └── README.md
+```

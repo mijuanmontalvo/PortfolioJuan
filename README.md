@@ -91,7 +91,7 @@ The website is fully responsive and optimized for desktop and mobile devices.
 
 ## Resume (CV)
 The CV is available for download directly from the website or here:
-📄 documents/CV_Juan_Montalvo_IT.pdf
+📄 [documents/CV_Juan_Montalvo_IT.pdf](https://github.com/mijuanmontalvo/PortfolioJuan/blob/main/documents/CV_Juan_Montalvo_IT.pdf)
 
 ## Learning Objectives
 

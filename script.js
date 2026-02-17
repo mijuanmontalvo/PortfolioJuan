@@ -45,3 +45,32 @@ function efectoHabilidades(){
 window.onscroll = function(){
     efectoHabilidades();
 } 
+
+
+const form = document.getElementById("contact-form");
+const responseMsg = document.getElementById("response");
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const data = {
+        name: form.name.value,
+        phone: form.phone.value,
+        email: form.email.value,
+        topic: form.topic.value,
+        message: form.message.value
+    };
+
+    fetch("https://script.google.com/macros/s/AKfycbyIggbuFhrG33Bx-qXDRu4dxFixg5yGzs0VX3_5GSwbgAxvwRUYJ4O20M4SlyvSXZHLtg/exec", {
+        method: "POST",
+        body: JSON.stringify(data)
+    })
+    .then(res => res.json())
+    .then(result => {
+        responseMsg.innerText = "Message sent successfully!";
+        form.reset();
+    })
+    .catch(err => {
+        responseMsg.innerText = "Error sending message.";
+    });
+});
